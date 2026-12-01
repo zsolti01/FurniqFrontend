@@ -38,7 +38,7 @@
     font-size: clamp(2.5rem, 4vw, 4.5rem);
     font-weight: 700;
     line-height: 1.1;
-    color: #49382C;
+    color: #5b4537;
     margin-bottom: 24px;
 }
 
@@ -73,13 +73,13 @@
 
 @media (hover: hover){
     .hero-button:hover{
-        background-color: #523927;
+        background-color: #5b4537;
         transform: translateY(-5px);
     }
 }
 
 .hero-button:active{
-    background-color: #523927;
+    background-color: #5b4537;
     transform: translateY(0) scale(0.97);
 }
 
@@ -196,7 +196,7 @@
   }
 
   .hero-left h1 {
-    font-size: 1.9rem;
+    font-size: 2.1rem;
   }
 
   .hero-right {
