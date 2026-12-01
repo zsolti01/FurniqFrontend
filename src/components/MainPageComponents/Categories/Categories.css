@@ -3,6 +3,7 @@
     .categories-component{
         padding: 50px 80px 80px;
         color: #5b4537;
+        scroll-margin-top: 60px;
     }
 
     .categories-component h2{
@@ -23,6 +24,7 @@
     .categories-component{
         padding: 20px 80px 80px;
         color: #5b4537;
+        scroll-margin-top: 80px;
     }
 
     .categories-component h2{
@@ -103,6 +105,7 @@
     .categories-component{
         padding: 20px 20px 20px;
         color: #5b4537;
+        scroll-margin-top: 70px;
     }
 
     .categories-component h2{

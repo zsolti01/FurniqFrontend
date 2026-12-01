@@ -7,7 +7,7 @@ const images = [
     "https://fabfinds.co.uk/cdn/shop/articles/cosy_christmas_with_fabfinds_hero_image_2.png?v=1792664759&width=1672",
 ];
 
-export default function Hero() {
+export default function Hero({onClick}) {
 
     const [currentIndex, setCurrentIndex] = useState(0);
 
@@ -26,7 +26,7 @@ export default function Hero() {
             <div className='hero-left'>
                 <h1>Your dream home starts here</h1>
                 <p>Discover furniture that brings comfort and style into every corner of your home</p>
-                <button className='hero-button'>Shop now <span>&#8594;</span></button>
+                <button onClick={onClick} className='hero-button'>Shop now <span>&#8594;</span></button>
             </div>
 
             <div className="hero-right">

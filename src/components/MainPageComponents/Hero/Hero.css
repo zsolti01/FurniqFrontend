@@ -1,6 +1,6 @@
 .hero{
     width: 100%;
-    padding: 40px 5%;
+    padding: 50px 5%;
     background-color: #F7F3EF;
 }
 
@@ -63,11 +63,24 @@
     font-weight: 600;
     cursor: pointer;
     transition: 0.3s ease;
+    -webkit-tap-highlight-color: transparent;
 }
 
-.hero-button:hover{
+/* .hero-button:hover{
     background-color: #523927;
     transform: translateY(-5px);
+} */
+
+@media (hover: hover){
+    .hero-button:hover{
+        background-color: #523927;
+        transform: translateY(-5px);
+    }
+}
+
+.hero-button:active{
+    background-color: #523927;
+    transform: translateY(0) scale(0.97);
 }
 
 .hero-button span{

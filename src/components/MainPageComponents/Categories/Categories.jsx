@@ -2,9 +2,9 @@ import './Categories.css'
 import categories from '../../../data/categories.js'
 import CategoryCard from '../CategoryCard/CategoryCard'
 
-export default function Categories() {
+export default function Categories({sectionRef}) {
   return (
-    <div className='categories-component'>
+    <div ref={sectionRef} className='categories-component'>
 
       <h2>Our top Categories</h2>
       
