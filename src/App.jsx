@@ -1,6 +1,6 @@
 import './app.css'
-//import MainPage from './pages/MainPage/MainPage'
-import CategoriesPage from './pages/CategoriesPage/CategoriesPage'
+import MainPage from './pages/MainPage/MainPage'
+//import CategoriesPage from './pages/CategoriesPage/CategoriesPage'
 
 function App() {
 
@@ -9,7 +9,7 @@ function App() {
     <div>
       <div className='app-layout'>
         <main className='main-content'>
-          <CategoriesPage />
+          <MainPage />
         </main>
       </div>
     </div>
