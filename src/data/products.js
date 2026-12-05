@@ -55,7 +55,7 @@ const products = [
     },
     {
         id: 7,
-        category: "Kitchen - Dining",
+        category: "Kitchen",
         name: "Kitchen cabinet set",
         description: "Upgrade your culinary space with this modern kitchen cabinet set, beautifully combining sleek contemporary design with high-capacity storage.",
         price: 249990,
@@ -64,7 +64,7 @@ const products = [
     },
     {
         id: 8,
-        category: "Kitchen - Dining",
+        category: "Dining Room",
         name: "Wooden table",
         description: "This elegant dining table serves as the perfect centerpiece for your home, blending timeless style with a robust, family-friendly construction.",
         price: 69990,
@@ -73,7 +73,7 @@ const products = [
     },
     {
         id: 9,
-        category: "Kitchen - Dining",
+        category: "Dining Room",
         name: "Dining chair",
         description: "This premium dining chair perfectly blends ergonomic comfort with a sleek, modern aesthetic to elevate any dining space.",
         price: 19990,

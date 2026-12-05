@@ -1,6 +1,6 @@
 import './Products.css'
 import products from '../../../data/products.js'
-import ProductCard from '../../ProductCard/ProductCard.jsx'
+import ProductCard from '../../MainPageComponents/ProductCard/ProductCard.jsx'
 
 export default function Products() {
   return (
