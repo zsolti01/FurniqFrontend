@@ -5,7 +5,7 @@ import CategoriesList from "../../components/CategoriesPageComponents/Categories
 
 export default function CategoriesPage() {
   return (
-    <div className="categoriesPage">
+    <div className="categories-page">
         <Navbar />
 
         <div className='header'>

@@ -3,6 +3,7 @@ import Navbar from "../../components/Navbar/Navbar";
 import Hero from "../../components/MainPageComponents/Hero/Hero";
 import Categories from "../../components/MainPageComponents/Categories/Categories";
 import Products from "../../components/MainPageComponents/Products/Products";
+import './MainPage.css'
 
 export default function MainPage() {
 
@@ -13,7 +14,7 @@ export default function MainPage() {
   }
 
   return (
-    <div className="mainPage">
+    <div className="main-page">
         <Navbar />
 
         <div className="hero">
