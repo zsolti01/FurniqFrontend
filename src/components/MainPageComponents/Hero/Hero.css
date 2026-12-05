@@ -70,6 +70,7 @@
     transform: translateY(-5px);
 } */
 
+/* PC */
 @media (hover: hover){
     .hero-button:hover{
         background-color: #5b4537;
@@ -77,6 +78,7 @@
     }
 }
 
+/* Phone */
 .hero-button:active{
     background-color: #5b4537;
     transform: translateY(0) scale(0.97);
