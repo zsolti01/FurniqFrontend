@@ -1,16 +1,55 @@
-# React + Vite
+Furniq – Furniture E-commerce Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Furniq is a modern furniture e-commerce website where users can explore furniture products, browse categories, and manage their shopping experience.
 
-Currently, two official plugins are available:
+The project is being developed as a team project for our software development vocational examination.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Features
 
-## React Compiler
+Home Page – Featured categories, highlighted products, and promotional sections.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Categories – Browse furniture by category.
 
-## Expanding the ESLint configuration
+Products – Explore the available furniture collection.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Product Details – View detailed information about individual products.
+
+Shopping Cart – Add and manage products in the cart.
+
+User Authentication – Sign up and sign in.
+
+User Profile – Manage personal information and view previous orders.
+
+Wishlist – Save favorite products.
+
+Technologies
+
+Frontend
+
+- React
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- React Router
+
+Backend
+
+- ASP.NET Core Web API
+- C#
+
+Database
+
+- MySQL
+
+Development
+
+The frontend is built with reusable React components and CSS styling.
+
+The project uses Vite for development and fast refresh during development.
+
+Team Project
+
+Furniq is developed by a team of three students. The work is divided into frontend development, backend development, and database management.
+
+Furniq – Your dream home starts here
