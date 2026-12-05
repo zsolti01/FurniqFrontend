@@ -1,7 +1,8 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
-import './app.css'
 import MainPage from './pages/MainPage/MainPage'
 import CategoriesPage from './pages/CategoriesPage/CategoriesPage'
+import ProductsPage from './pages/ProductsPage/ProductsPage'
+import './app.css'
 
 function App() {
 
@@ -12,6 +13,7 @@ function App() {
           <Routes>
             <Route path='/' element={<MainPage />} />
             <Route path='/categories' element={<CategoriesPage />} />
+            <Route path='/products' element={<ProductsPage />} />
           </Routes>
         </main>
       </div>

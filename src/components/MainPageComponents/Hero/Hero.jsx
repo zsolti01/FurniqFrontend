@@ -26,7 +26,7 @@ export default function Hero({onClick}) {
             <div className='hero-left'>
                 <h1>Your dream home starts here</h1>
                 <p>Discover furniture that brings comfort and style into every corner of your home</p>
-                <button onClick={onClick} className='hero-button'>Shop now<span>&#8594;</span></button>
+                <button onClick={onClick} className='hero-button'>Shop now <span>&#8594;</span></button>
             </div>
 
             <div className="hero-right">

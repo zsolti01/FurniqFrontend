@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import './Navbar.css'
 import logoNavbar from '../../assets/img/Logos/logo3_brown_Navbar.png'
 import searchIcon from '../../assets/img/Navbar/search.png'
@@ -7,7 +8,7 @@ import cartIcon from '../../assets/img/Navbar/shopping-cart.png'
 export default function Navbar() {
   return (
     <div className='navbar'>
-        <img src={logoNavbar} alt="Furniq" className='logo'/>
+        <Link to="/"><img src={logoNavbar} alt="Furniq" className='logo'/></Link>
 
         <div className='search-box'>
           <img src={searchIcon} alt="Search" className='search-icon'/>
