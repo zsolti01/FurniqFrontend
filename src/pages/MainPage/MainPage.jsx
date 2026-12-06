@@ -21,13 +21,9 @@ export default function MainPage() {
           <Hero onClick={scrollToCategories}/>
         </div>
 
-        <div className="categories">
-          <Categories sectionRef={shopNowBtnRef}/>
-        </div>
+        <Categories sectionRef={shopNowBtnRef}/>
 
-        <div className="products">
-          <Products />
-        </div>
+        <Products />
     </div>
   )
 }
