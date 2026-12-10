@@ -19,7 +19,6 @@ body{
     display: flex;
     align-items: stretch;
     min-height: 100vh;
-    padding-top: 68px;
 }
 
 .main-content {
