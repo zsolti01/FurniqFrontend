@@ -254,7 +254,7 @@
     .all-categories-link span{
         color: #A07B62;
         transition: transform 0.2s ease;
-        font-size: 1.3rem;
+        font-size: 2rem;
     }
 
     .all-categories-link:hover span{

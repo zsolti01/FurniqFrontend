@@ -3,11 +3,13 @@ import MainPage from './pages/MainPage/MainPage'
 import CategoriesPage from './pages/CategoriesPage/CategoriesPage'
 import ProductsPage from './pages/ProductsPage/ProductsPage'
 import './app.css'
+import ScrollToTop from './components/ScrollToTop'
 
 function App() {
 
   return (
     <BrowserRouter>
+    <ScrollToTop />
       <div className='app-layout'>
         <main className="main-content">
           <Routes>
