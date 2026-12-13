@@ -1,4 +1,4 @@
-.header{
+.navbar-header{
     width: 100%;
     background-color: #FAF6F2;
     border-bottom: 1px solid #EFEAE4;
@@ -7,6 +7,7 @@
     top: 0;
     z-index: 50;
     box-sizing: border-box;
+    position: fixed;
 }
 
 .container{
@@ -188,6 +189,10 @@
     .header{
         padding: 0.875rem 1rem;
     }
+
+    .logo-icon{
+        margin-left: -25px;
+    }
     
     .nav,
     .search-wrapper{
@@ -196,6 +201,7 @@
     
     .actions{
         gap: 1.25rem;
+        margin-right: -25px;
     }
 
     .action-icon{

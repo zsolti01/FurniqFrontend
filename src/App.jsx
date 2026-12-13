@@ -4,6 +4,7 @@ import CategoriesPage from './pages/CategoriesPage/CategoriesPage'
 import ProductsPage from './pages/ProductsPage/ProductsPage'
 import './app.css'
 import ScrollToTop from './components/ScrollToTop'
+import Navbar from './components/Navbar/Navbar'
 
 function App() {
 
@@ -11,6 +12,7 @@ function App() {
     <BrowserRouter>
     <ScrollToTop />
       <div className='app-layout'>
+        <Navbar /> 
         <main className="main-content">
           <Routes>
             <Route path='/' element={<MainPage />} />

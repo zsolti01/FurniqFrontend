@@ -8,7 +8,7 @@ export default function Navbar() {
   const [searchQuery, setSearchQuery] = useState('');
 
   return (
-    <header className='header'>
+    <header className='navbar-header'>
       <div className="container">
 
         <div className="left-section">
