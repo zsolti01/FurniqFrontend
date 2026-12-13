@@ -14,7 +14,7 @@ export default function Categories({sectionRef}) {
       
       <div className='categories-grid'>
 
-        {categories.map((category) => {
+        {categories.slice(0, 4).map((category) => {
           return <CategoryCard key={category.id} name={category.name} imgUrl={category.imgUrl} />
         })}
         
