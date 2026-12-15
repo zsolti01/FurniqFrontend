@@ -11,6 +11,39 @@
 }
 
 .header p{
-    font-size: 19px;
+    font-size: 20px;
     color: #655A51;
+}
+
+/* M */
+@media (max-width: 992px) {
+    .header h1{
+        font-size: 55px;
+    }
+
+    .header p{
+        font-size: 17px;
+    }
+}
+
+/* S */
+@media (max-width: 768px) {
+    .header h1{
+        font-size: 47px;
+    }
+
+    .header p{
+        font-size: 16px;
+    }
+}
+
+/* XS */
+@media (max-width: 576px) {
+    .header h1{
+        font-size: 40px;
+    }
+
+    .header p{
+        font-size: 14px;
+    }
 }
