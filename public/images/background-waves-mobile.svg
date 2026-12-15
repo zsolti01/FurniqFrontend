@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 900" width="430" height="900">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8F0E8"/>
+      <stop offset="1" stop-color="#F5E9DE"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAD6C4" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#F0E0D2" stop-opacity=".18"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E5CEBA" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#F3E6DA" stop-opacity=".12"/>
+    </linearGradient>
+  </defs>
+  <rect width="430" height="900" fill="url(#base)"/>
+  <path d="M0 0H430V105C370 118 342 145 300 178C246 221 193 233 132 223C76 214 36 228 0 263Z" fill="url(#wave1)"/>
+  <path d="M0 0H260C236 55 215 105 165 143C116 181 52 187 0 229Z" fill="#EBD9C9" opacity=".42"/>
+  <path d="M430 70C369 96 348 137 322 178C293 224 262 254 216 279C294 267 368 236 430 194Z" fill="url(#wave2)"/>
+  <path d="M0 310C68 273 132 273 196 292C258 311 322 304 430 246V335C330 379 249 382 176 358C102 334 47 341 0 372Z" fill="#EAD8C8" opacity=".16"/>
+</svg>

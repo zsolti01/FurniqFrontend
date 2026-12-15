@@ -19,6 +19,21 @@ body{
     display: flex;
     align-items: stretch;
     min-height: 100vh;
+    background-image: url('/public/images/background-waves.svg');
+    background-size: 100% auto;
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-color: #F7EDE3;
+}
+
+@media (max-width: 576px) {
+    .app-layout{
+        background-image: url('/public/images/background-waves-mobile.svg');
+        background-size: 100% auto;
+        background-position: center top;
+        background-repeat: no-repeat;
+        background-color: #F7EDE3;
+    }
 }
 
 .main-content {

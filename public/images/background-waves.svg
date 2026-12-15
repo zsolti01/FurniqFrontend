@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1440 500"
+     preserveAspectRatio="none">
+
+    <rect width="1440" height="500" fill="#F7EDE3"/>
+
+    <path
+        d="M0 0 H1440 V120
+           C1200 250 1100 180 900 280
+           C650 400 400 200 200 300
+           L0 350 Z"
+        fill="#F2E2D3"
+        opacity="0.7"
+    />
+
+    <path
+        d="M0 0 H1440 V50
+           C1200 150 1000 100 800 180
+           C500 280 250 120 0 220 Z"
+        fill="#EBD8C6"
+        opacity="0.35"
+    />
+
+</svg>
