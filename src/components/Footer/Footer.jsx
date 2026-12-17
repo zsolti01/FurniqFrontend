@@ -5,7 +5,13 @@ import './Footer.css'
 
 export default function Footer() {
 
-  const [email, setEmail] = useState('')
+  const [email, setEmail] = useState('');
+
+  const handleNewsletterSubmit = (e) => {
+    e.preventDefault();
+    console.log('Newsletter email submitted:', email);
+    setEmail('');
+  };
 
   return (
     <footer className="footer">
@@ -64,6 +70,20 @@ export default function Footer() {
                 <li>Terms & Conditions</li>
               </ul>
             </div>
+          </div>
+
+          <div className="footer-newsletter">
+            <h4>Subscribe to our newsletter!</h4>
+            <p>Be the first to know about new products, sales and special offers!</p>
+            <form className="footer-newsletter-form">
+              <div className="footer-input-wrapper">
+                <Mail className="footer-mail-icon" size={18}/>
+                <input type="email" placeholder="Your email address" value={email} onChange={(e) => setEmail(e.target.value)} required/>
+              </div>
+              <button type="submit" className="footer-submit-btn" aria-label="Subscribe">
+                <ArrowRight size={20} />
+              </button>
+            </form>
           </div>
         </div>
       </div>
