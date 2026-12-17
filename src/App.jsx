@@ -5,7 +5,7 @@ import ProductsPage from './pages/ProductsPage/ProductsPage'
 import './app.css'
 import ScrollToTop from './components/ScrollToTop'
 import Navbar from './components/Navbar/Navbar'
-//import Footer from './components/Footer/Footer'
+import Footer from './components/Footer/Footer'
 
 function App() {
 
@@ -20,7 +20,9 @@ function App() {
             <Route path='/categories' element={<CategoriesPage />} />
             <Route path='/products' element={<ProductsPage />} />
           </Routes>
+          <Footer />
         </main>
+        
       </div>
     </BrowserRouter>
   )
