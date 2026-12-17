@@ -33,6 +33,38 @@ export default function Footer() {
               </span>
             </div>
           </div>
+
+          <div className="footer-links-group">
+            <div className="footer-column">
+              <h4>Shop</h4>
+              <ul>
+                <li>Categories</li>
+                <li>Products</li>
+                <li>Sale</li>
+                <li>New Arrivals</li>
+              </ul>
+            </div>
+
+            <div className="footer-column">
+              <h4>Customer Service</h4>
+              <ul>
+                <li>Contact</li>
+                <li>FAQ</li>
+                <li>Shipping & Payment</li>
+                <li>Returns</li>
+                <li>Warranty</li>
+              </ul>
+            </div>
+
+            <div className="footer-column">
+              <h4>About Us</h4>
+              <ul>
+                <li>About Us</li>
+                <li>Privacy Policy</li>
+                <li>Terms & Conditions</li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
     </footer>
