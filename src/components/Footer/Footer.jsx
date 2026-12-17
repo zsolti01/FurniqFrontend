@@ -75,7 +75,7 @@ export default function Footer() {
           <div className="footer-newsletter">
             <h4>Subscribe to our newsletter!</h4>
             <p>Be the first to know about new products, sales and special offers!</p>
-            <form className="footer-newsletter-form">
+            <form className="footer-newsletter-form" onSubmit={handleNewsletterSubmit}>
               <div className="footer-input-wrapper">
                 <Mail className="footer-mail-icon" size={18}/>
                 <input type="email" placeholder="Your email address" value={email} onChange={(e) => setEmail(e.target.value)} required/>
@@ -85,6 +85,10 @@ export default function Footer() {
               </button>
             </form>
           </div>
+        </div>
+
+        <div className="footer-bottom">
+          <p>&copy; 2026 Furniq. All rights reserved.</p>
         </div>
       </div>
     </footer>
