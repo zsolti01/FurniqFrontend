@@ -12,7 +12,6 @@ export default function Categories({sectionRef}) {
     .then(resp => resp.json())
     .then(data => setCategories(data))
   }, [])
-  
 
   return (
     <div ref={sectionRef} className='categories-component'>
