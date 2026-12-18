@@ -1,6 +1,5 @@
 import { useState, useEffect } from 'react'
 import './CategoriesList.css'
-//import categories from '../../../data/categories'
 import CategoryCard from '../../MainPageComponents/CategoryCard/CategoryCard'
 
 export default function CategoriesList() {

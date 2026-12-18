@@ -1,9 +1,19 @@
+import { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import './Categories.css'
-import categories from '../../../data/categories.js'
 import CategoryCard from '../CategoryCard/CategoryCard'
 
 export default function Categories({sectionRef}) {
+
+  const [categories, setCategories] = useState([])
+
+  useEffect(() => {
+    fetch('https://localhost:7080/api/Category/featured')
+    .then(resp => resp.json())
+    .then(data => setCategories(data))
+  }, [])
+  
+
   return (
     <div ref={sectionRef} className='categories-component'>
 
