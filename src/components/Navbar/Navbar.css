@@ -47,7 +47,7 @@
 
 .logo-text{
     font-size: 1.7rem;
-    font-weight: 800;
+    font-weight: 700;
     letter-spacing: -0.5px;
 }
 
@@ -192,6 +192,10 @@
 
     .logo-icon{
         margin-left: -25px;
+    }
+
+    .logo-text{
+        font-weight: 800;
     }
     
     .nav,
