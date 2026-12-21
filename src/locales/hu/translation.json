@@ -1,0 +1,43 @@
+{
+    "navbar": {
+        "categories": "Kategóriák",
+        "products": "Termékek",
+        "search": "Mit keresel?"
+    },
+    "mainPage": {
+        "title": "Itt kezdődik álmaid otthona",
+        "description": "Fedezd fel bútorainkat, és teremts kényelmes, stílusos otthont minden helyiségben!",
+        "shopNow": "Vásárlás most",
+        "ourTopCategories": "Népszerű kategóriáink",
+        "allCategories": "Összes kategória",
+        "featuredProducts": "Kiemelt termékeink",
+        "allProducts": "Összes termék"
+    },
+    "categoriesPage": {
+        "title": "Kategóriák",
+        "description1": "Nem tudod, hol kezdd?",
+        "description2": "Fedezd fel bútorainkat, és találd meg a tökéletes darabokat otthonod minden helyiségébe!"
+    },
+    "footer": {
+        "tagline": "Designed for Living",
+        "description": "Stílusos és kényelmes bútorok, hogy igazán otthon érezd magad.",
+        "shop": "Vásárlás",
+        "categories": "Kategóriák",
+        "products": "Termékek",
+        "sale": "Akciók",
+        "newArrivals": "Újdonságok",
+        "customerService": "Ügyfélszolgálat",
+        "contact": "Kapcsolat",
+        "faq": "Gyakran ismételt kérdések",
+        "shippingAndPayment": "Szállítás és Fizetés",
+        "returns": "Visszaküldés",
+        "warranty": "Garancia",
+        "aboutUs": "Rólunk",
+        "privacyPolicy": "Adatvédelmi tájékoztató",
+        "termsAndConditions": "Általános szerződési feltételek",
+        "subscribe": "Iratkozz fel hírlevelünkre!",
+        "subscribeDescription": "Értesülj elsőként újdonságainkról, akcióinkról és különleges ajánlatainkról!",
+        "newsletterInputPlaceholder": "E-mail-címed",
+        "footerBottom": "Minden jog fenntartva."
+    }
+}

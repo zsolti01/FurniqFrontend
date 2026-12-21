@@ -1,0 +1,43 @@
+{
+    "navbar": {
+        "categories": "Categories",
+        "products": "Products",
+        "search": "What are you looking for?"
+    },
+    "mainPage": {
+        "title": "Your dream home starts here",
+        "description" : "Discover furniture that brings comfort and style into every corner of your home",
+        "shopNow": "Shop now",
+        "ourTopCategories": "Our top Categories",
+        "allCategories": "All Categories",
+        "featuredProducts": "Featured Products",
+        "allProducts": "All Products"
+    },
+    "categoriesPage": {
+        "title": "Categories",
+        "description1": "Not sure where to start?",
+        "description2": "Explore our furniture collections by room below."
+    },
+    "footer": {
+        "tagline": "Designed for Living",
+        "description": "Stylish and comfortable furniture for every home",
+        "shop": "Shop",
+        "categories": "Categories",
+        "products": "Products",
+        "sale": "Sale",
+        "newArrivals": "New Arrivals",
+        "customerService": "Customer Service",
+        "contact": "Contact",
+        "faq": "FAQ",
+        "shippingAndPayment": "Shipping & Payment",
+        "returns": "Returns",
+        "warranty": "Warranty",
+        "aboutUs": "About Us",
+        "privacyPolicy": "Privacy Policy",
+        "termsAndConditions": "Terms & Conditions",
+        "subscribe": "Subscribe to our newsletter!",
+        "subscribeDescription": "Be the first to know about new products, sales and special offers!",
+        "newsletterInputPlaceholder": "Your email address",
+        "footerBottom": "All rights reserved."
+    }
+}
