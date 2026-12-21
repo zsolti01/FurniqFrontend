@@ -1,17 +1,23 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Armchair, Search, User, Heart, ShoppingCart } from 'lucide-react';
+import { Armchair, Search, User, Heart, ShoppingCart, Menu, X } from 'lucide-react';
 import './Navbar.css';
 
 export default function Navbar() {
 
   const [searchQuery, setSearchQuery] = useState('');
+  const [menuOpen, setMenuOpen] = useState(false);
+  const closeMenu = () => setMenuOpen(false);
 
   return (
     <header className='navbar-header'>
       <div className="container">
 
         <div className="left-section">
+          <button type='button' className='menu-toggle' aria-label={menuOpen ? 'Close menu' : 'Open menu'} aria-expanded={menuOpen} onClick={() => setMenuOpen((prev) => !prev)}>
+            {menuOpen ? <X className='action-icon' strokeWidth={1.75} /> : <Menu className='action-icon' strokeWidth={1.75} />}
+          </button>
+          
           <Link to="/" className='logo'>
             <Armchair className='logo-icon' />
             <span className="logo-text">Furniq</span>
