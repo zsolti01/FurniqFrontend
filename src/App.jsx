@@ -3,7 +3,7 @@ import MainPage from './pages/MainPage/MainPage'
 import CategoriesPage from './pages/CategoriesPage/CategoriesPage'
 import ProductsPage from './pages/ProductsPage/ProductsPage'
 import './app.css'
-import ScrollToTop from './components/ScrollToTop'
+import ScrollToTop from './components/ScrollToTop/ScrollToTop'
 import Navbar from './components/Navbar/Navbar'
 import Footer from './components/Footer/Footer'
 

@@ -9,7 +9,11 @@ export default function Navbar() {
   const [searchQuery, setSearchQuery] = useState('');
   const [menuOpen, setMenuOpen] = useState(false);
   const closeMenu = () => setMenuOpen(false);
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const currentLang = i18n.resolvedLanguage || 'en';
+  const changeLanguage = (lng) => {
+    i18n.changeLanguage(lng);
+  }
 
   return (
     <header className='navbar-header'>
@@ -35,6 +39,12 @@ export default function Navbar() {
           <div className="search-wrapper">
             <Search className='search-icon' />
             <input type="text" value={searchQuery} onChange={(e) => setSearchQuery(e.target.value)} placeholder={t('navbar.search')} className='search-input'/>
+          </div>
+
+          <div className="lang-switcher lang-desktop" role='group' aria-label='Language'>
+            <button type='button' className={`lang-btn ${currentLang === 'en' ? 'is-active' : ''}`} aria-pressed={currentLang === 'en'} onClick={() => changeLanguage('en')}>EN</button>
+            <span className="lang-divider" aria-hidden="true">|</span>
+            <button type='button' className={`lang-btn ${currentLang === 'hu' ? 'is-active' : ''}`} aria-pressed={currentLang === 'hu'} onClick={() => changeLanguage('hu')}>HU</button>
           </div>
 
           <div className="actions">
@@ -64,6 +74,12 @@ export default function Navbar() {
           <Link to="/products" className="mobile-nav-link" tabIndex={menuOpen ? 0 : -1} onClick={closeMenu}>
             {t('navbar.products')}
           </Link>
+
+          <div className='lang-switcher lang-mobile' role='group' aria-label='Language'>
+            <button type='button' className={`lang-btn ${currentLang === 'en' ? 'is-active' : ''}`} aria-pressed={currentLang === 'en'} tabIndex={menuOpen ? 0 : -1} onClick={() => {changeLanguage('en'); closeMenu();}}>EN</button>
+            <span className="lang-divider" aria-hidden="true">|</span>
+            <button type='button' className={`lang-btn ${currentLang === 'hu' ? 'is-active' : ''}`} aria-pressed={currentLang === 'hu'} tabIndex={menuOpen ? 0 : -1} onClick={() => {changeLanguage('hu'); closeMenu();}}>HU</button>
+          </div>
         </nav>
       </div>
 

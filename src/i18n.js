@@ -17,4 +17,11 @@ i18next.use(initReactI18next).init({
     }
 });
 
+document.documentElement.lang = savedLanguage;
+
+i18next.on('languageChanged', (lng) => {
+    localStorage.setItem('furniq-language', lng);
+    document.documentElement.lang = lng;
+});
+
 export default i18next;
