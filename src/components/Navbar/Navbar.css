@@ -138,6 +138,45 @@
     border-color: #5D4334;
 }
 
+.lang-switcher{
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    flex-shrink: 0;
+}
+
+.lang-btn{
+    background: none;
+    border: none;
+    padding: 0.2rem 0.25rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #8C7B70;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.lang-btn:hover{
+    color: #3B2A21;
+}
+
+.lang-btn.is-active{
+    color: #3B2A21;
+    font-weight: 700;
+    border-bottom-color: #7A5C4B;
+}
+
+.lang-divider{
+    color: #D8CEC4;
+    font-size: 0.85rem;
+    user-select: none;
+}
+
+.lang-mobile{
+    display: none;
+}
+
 .actions{
     display: flex;
     align-items: center;
@@ -259,6 +298,17 @@
 
     .search-wrapper{
         max-width: 18rem;
+    }
+
+    .lang-desktop{
+        display: none;
+    }
+
+    .lang-mobile{
+        display: flex;
+        padding: 0.625rem 0.25rem 0.25rem;
+        margin-top: 0.25rem;
+        border-top: 1px solid #EFEAE4;
     }
 
     .mobile-drawer{
