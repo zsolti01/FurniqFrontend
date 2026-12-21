@@ -54,16 +54,16 @@ export default function Navbar() {
 
       </div>
 
-      {menuOpen && (
+      <div className={`mobile-drawer-wrapper ${menuOpen ? 'is-open' : ''}`} aria-hidden={!menuOpen}>
         <nav className="mobile-drawer" aria-label='Mobile navigation'>
-          <Link to="/categories" className="mobile-nav-link" onClick={closeMenu}>
+          <Link to="/categories" className="mobile-nav-link" tabIndex={menuOpen ? 0 : -1} onClick={closeMenu}>
             Categories
           </Link>
-          <Link to="/products" className="mobile-nav-link" onClick={closeMenu}>
+          <Link to="/products" className="mobile-nav-link" tabIndex={menuOpen ? 0 : -1} onClick={closeMenu}>
             Products
           </Link>
         </nav>
-      )}
+      </div>
 
     </header>
   )
