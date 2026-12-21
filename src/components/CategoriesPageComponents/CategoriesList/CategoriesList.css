@@ -16,6 +16,10 @@
         padding: 50px 80px 80px;
         scroll-margin-top: 60px;
     }
+
+    .categories-page-categories h1 {
+        text-align: center;
+    }
 }
 
 /* L */
@@ -48,6 +52,11 @@
     .categories-page-categories {
         padding: 20px;
         scroll-margin-top: 70px;
+    }
+
+    .categories-page-categories h1 {
+        text-align: center;
+        font-size: 25px;
     }
 
     .categories-page-categories .categories-page-categories-grid {
