@@ -40,6 +40,8 @@
         "subscribe": "Iratkozz fel hírlevelünkre!",
         "subscribeDescription": "Értesülj elsőként újdonságainkról, akcióinkról és különleges ajánlatainkról!",
         "newsletterInputPlaceholder": "E-mail-címed",
+        "newsletterTY": "Köszönjük!",
+        "newsletterError": "Hiba! Kérlek próbáld újra.",
         "footerBottom": "Minden jog fenntartva."
     },
     "productsPage": {

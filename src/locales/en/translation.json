@@ -40,6 +40,8 @@
         "subscribe": "Subscribe to our newsletter!",
         "subscribeDescription": "Be the first to know about new products, sales and special offers!",
         "newsletterInputPlaceholder": "Your email address",
+        "newsletterTY": "Thank you!",
+        "newsletterError": "Error! Please try again.",
         "footerBottom": "All rights reserved."
     },
     "productsPage": {
