@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Armchair, Search, User, Heart, ShoppingCart, Menu, X } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 import './Navbar.css';
 
 export default function Navbar() {
@@ -8,6 +9,7 @@ export default function Navbar() {
   const [searchQuery, setSearchQuery] = useState('');
   const [menuOpen, setMenuOpen] = useState(false);
   const closeMenu = () => setMenuOpen(false);
+  const { t } = useTranslation();
 
   return (
     <header className='navbar-header'>
@@ -24,15 +26,15 @@ export default function Navbar() {
           </Link>
 
           <nav className="nav">
-            <Link to="/categories" className='nav-link'>Categories</Link>
-            <Link to="/products" className='nav-link'>Products</Link>
+            <Link to="/categories" className='nav-link'>{t('navbar.categories')}</Link>
+            <Link to="/products" className='nav-link'>{t('navbar.products')}</Link>
           </nav>
         </div>
 
         <div className="right-section">
           <div className="search-wrapper">
             <Search className='search-icon' />
-            <input type="text" value={searchQuery} onChange={(e) => setSearchQuery(e.target.value)} placeholder='What are you looking for?' className='search-input'/>
+            <input type="text" value={searchQuery} onChange={(e) => setSearchQuery(e.target.value)} placeholder={t('navbar.search')} className='search-input'/>
           </div>
 
           <div className="actions">
@@ -57,10 +59,10 @@ export default function Navbar() {
       <div className={`mobile-drawer-wrapper ${menuOpen ? 'is-open' : ''}`} aria-hidden={!menuOpen}>
         <nav className="mobile-drawer" aria-label='Mobile navigation'>
           <Link to="/categories" className="mobile-nav-link" tabIndex={menuOpen ? 0 : -1} onClick={closeMenu}>
-            Categories
+            {t('navbar.categories')}
           </Link>
           <Link to="/products" className="mobile-nav-link" tabIndex={menuOpen ? 0 : -1} onClick={closeMenu}>
-            Products
+            {t('navbar.products')}
           </Link>
         </nav>
       </div>

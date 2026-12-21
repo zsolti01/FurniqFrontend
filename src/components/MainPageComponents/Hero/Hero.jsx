@@ -1,4 +1,5 @@
 import { useState, useEffect} from "react";
+import { useTranslation } from "react-i18next";
 import './Hero.css'
 
 const images = [
@@ -10,6 +11,8 @@ const images = [
 export default function Hero({onClick}) {
 
     const [currentIndex, setCurrentIndex] = useState(0);
+
+    const { t } = useTranslation();
 
     useEffect(() => {
       const timer = setInterval(() => {
@@ -24,9 +27,9 @@ export default function Hero({onClick}) {
         <div className='hero-content'>
 
             <div className='hero-left'>
-                <h1>Your dream home starts here</h1>
-                <p>Discover furniture that brings comfort and style into every corner of your home</p>
-                <button onClick={onClick} className='hero-button'>Shop now <span>&#8594;</span></button>
+                <h1>{t('mainPage.title')}</h1>
+                <p>{t('mainPage.description')}</p>
+                <button onClick={onClick} className='hero-button'>{t('mainPage.shopNow')} <span>&#8594;</span></button>
             </div>
 
             <div className="hero-right">

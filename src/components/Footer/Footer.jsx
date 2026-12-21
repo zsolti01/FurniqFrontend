@@ -1,6 +1,7 @@
 import { useState } from "react"
 import { Armchair, Mail, ArrowRight } from "lucide-react"
 import { FaInstagram, FaFacebook, FaYoutube, FaTiktok } from "react-icons/fa"
+import { useTranslation } from "react-i18next"
 import './Footer.css'
 
 export default function Footer() {
@@ -13,6 +14,8 @@ export default function Footer() {
     setEmail('');
   };
 
+  const { t } = useTranslation();
+
   return (
     <footer className="footer">
       <div className="footer-container">
@@ -22,8 +25,8 @@ export default function Footer() {
               <Armchair className="footer-logo-icon" size={32} strokeWidth={2.2}/>
               <span className="footer-logo-text">Furniq</span>
             </div>
-            <p className="footer-tagline">Designed for Living</p>
-            <p className="footer-description">Stylish and comfortable furniture for every home</p>
+            <p className="footer-tagline">{t('footer.tagline')}</p>
+            <p className="footer-description">{t('footer.description')}</p>
             <div className="footer-socials">
               <span className="footer-social-box" aria-label="Instagram">
                 <FaInstagram />
@@ -42,43 +45,43 @@ export default function Footer() {
 
           <div className="footer-links-group">
             <div className="footer-column">
-              <h4>Shop</h4>
+              <h4>{t('footer.shop')}</h4>
               <ul>
-                <li>Categories</li>
-                <li>Products</li>
-                <li>Sale</li>
-                <li>New Arrivals</li>
+                <li>{t('footer.categories')}</li>
+                <li>{t('footer.products')}</li>
+                <li>{t('footer.sale')}</li>
+                <li>{t('footer.newArrivals')}</li>
               </ul>
             </div>
 
             <div className="footer-column">
-              <h4>Customer Service</h4>
+              <h4>{t('footer.customerService')}</h4>
               <ul>
-                <li>Contact</li>
-                <li>FAQ</li>
-                <li>Shipping & Payment</li>
-                <li>Returns</li>
-                <li>Warranty</li>
+                <li>{t('footer.contact')}</li>
+                <li>{t('footer.faq')}</li>
+                <li>{t('footer.shippingAndPayment')}</li>
+                <li>{t('footer.returns')}</li>
+                <li>{t('footer.warranty')}</li>
               </ul>
             </div>
 
             <div className="footer-column">
-              <h4>About Us</h4>
+              <h4>{t('footer.aboutUs')}</h4>
               <ul>
-                <li>About Us</li>
-                <li>Privacy Policy</li>
-                <li>Terms & Conditions</li>
+                <li>{t('footer.aboutUs')}</li>
+                <li>{t('footer.privacyPolicy')}</li>
+                <li>{t('footer.termsAndConditions')}</li>
               </ul>
             </div>
           </div>
 
           <div className="footer-newsletter">
-            <h4>Subscribe to our newsletter!</h4>
-            <p>Be the first to know about new products, sales and special offers!</p>
+            <h4>{t('footer.subscribe')}</h4>
+            <p>{t('footer.subscribeDescription')}</p>
             <form className="footer-newsletter-form" onSubmit={handleNewsletterSubmit}>
               <div className="footer-input-wrapper">
                 <Mail className="footer-mail-icon" size={18}/>
-                <input type="email" placeholder="Your email address" value={email} onChange={(e) => setEmail(e.target.value)} required/>
+                <input type="email" placeholder={t('footer.newsletterInputPlaceholder')} value={email} onChange={(e) => setEmail(e.target.value)} required/>
               </div>
               <button type="submit" className="footer-submit-btn" aria-label="Subscribe">
                 <ArrowRight size={20} />
@@ -88,7 +91,7 @@ export default function Footer() {
         </div>
 
         <div className="footer-bottom">
-          <p>&copy; 2026 Furniq. All rights reserved.</p>
+          <p>&copy; 2026 Furniq. {t('footer.footerBottom')}</p>
         </div>
       </div>
     </footer>
