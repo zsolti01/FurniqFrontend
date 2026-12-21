@@ -17,8 +17,8 @@ export default function Navbar() {
           <button type='button' className='menu-toggle' aria-label={menuOpen ? 'Close menu' : 'Open menu'} aria-expanded={menuOpen} onClick={() => setMenuOpen((prev) => !prev)}>
             {menuOpen ? <X className='action-icon' strokeWidth={1.75} /> : <Menu className='action-icon' strokeWidth={1.75} />}
           </button>
-          
-          <Link to="/" className='logo'>
+
+          <Link to="/" className='logo' onClick={closeMenu}>
             <Armchair className='logo-icon' />
             <span className="logo-text">Furniq</span>
           </Link>
@@ -36,23 +36,35 @@ export default function Navbar() {
           </div>
 
           <div className="actions">
-            <Link to="/favourites" aria-label='Favourites' className='icon-btn'>
+            <Link to="/favourites" aria-label='Favourites' className='icon-btn' onClick={closeMenu}>
               <Heart className='action-icon' strokeWidth={1.75} />
               <span className="badge">0</span>
             </Link>
 
-            <Link to="/cart" aria-label='Cart' className='icon-btn'>
+            <Link to="/cart" aria-label='Cart' className='icon-btn' onClick={closeMenu}>
               <ShoppingCart className='action-icon' strokeWidth={1.75} />
               <span className="badge">0</span>
             </Link>
 
-            <Link to="/profile" aria-label='Profile' className='icon-btn'>
+            <Link to="/profile" aria-label='Profile' className='icon-btn' onClick={closeMenu}>
               <User className='action-icon' strokeWidth={1.75} />
             </Link>
           </div>
         </div>
 
       </div>
+
+      {menuOpen && (
+        <nav className="mobile-drawer" aria-label='Mobile navigation'>
+          <Link to="/categories" className="mobile-nav-link" onClick={closeMenu}>
+            Categories
+          </Link>
+          <Link to="/products" className="mobile-nav-link" onClick={closeMenu}>
+            Products
+          </Link>
+        </nav>
+      )}
+
     </header>
   )
 }
