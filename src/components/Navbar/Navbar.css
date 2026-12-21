@@ -50,10 +50,11 @@
     padding-left: 80px;
     padding-right: 80px;
     flex-shrink: 0;
+    transition: color 0.2s ease;
 }
 
 .logo:hover{
-    opacity: 0.85;
+    color: #7A5C4B;
 }
 
 .logo-icon{
