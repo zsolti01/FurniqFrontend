@@ -7,31 +7,10 @@ import './Footer.css'
 export default function Footer() {
 
   const [email, setEmail] = useState('');
-  const [status, setStatus] = useState('');
 
-  const handleNewsletterSubmit = async (e) => {
+  const handleNewsletterSubmit = (e) => {
     e.preventDefault();
-    setStatus('sending');
-
-    try {
-      const res = await fetch('https://formspree.io/f/xoewkywr', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Accept: 'application/json',
-        },
-        body: JSON.stringify({ email }),
-      });
-
-      if (res.ok) {
-        setEmail('');
-        setStatus('subscribed');
-      } else {
-        setStatus('error');
-      }
-    } catch {
-      setStatus('error');
-    }
+    setEmail('');
   };
 
   const { t } = useTranslation();
@@ -107,8 +86,6 @@ export default function Footer() {
                 <ArrowRight size={20} />
               </button>
             </form>
-            {status === 'subscribed' && <p>{t('footer.newsletterTY')}</p>}
-            {status === 'error' && <p>{t('footer.newsletterError')}</p>}
           </div>
         </div>
 
