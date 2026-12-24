@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import './CategoriesList.css'
-import CategoryCard from '../../MainPageComponents/CategoryCard/CategoryCard'
+import CategoriesListCard from '../CategoriesListCard/CategoriesListCard'
 
 export default function CategoriesList() {
 
@@ -16,7 +16,7 @@ export default function CategoriesList() {
     <div className='categories-page-categories'>
       <div className="categories-page-categories-grid">
         {categories.map((category) => {
-          return <CategoryCard key={category.id} name={category.name} imgUrl={category.imgUrl} />
+          return <CategoriesListCard key={category.id} name={category.name} imgUrl={category.imgUrl} />
         })}
       </div>
     </div>
