@@ -9,12 +9,12 @@ export default function Header() {
 
   return (
     <header className="categories-header-wrapper">
-      <div className="header-container">
+      <div className="categories-header-container">
         <nav className="breadcrumb" aria-label='Breadcrumb'>
           <Link to="/" className='breadcrumb-home' aria-label='Home'>
             <Home size={16} strokeWidth={2} />
           </Link>
-          <span className="breadcumb-separator">/</span>
+          <span className="breadcrumb-separator">/</span>
           <span className="breadcrumb-current">{t('categoriesPage.title')}</span>
         </nav>
 
