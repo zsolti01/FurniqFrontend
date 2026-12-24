@@ -16,7 +16,8 @@
     "categoriesPage": {
         "title": "Kategóriák",
         "description1": "Nem tudod, hol kezdd?",
-        "description2": "Fedezd fel bútorainkat helyiségek szerint."
+        "description2": "Fedezd fel bútorainkat helyiségek szerint.",
+        "productCount": "termék"
     },
     "footer": {
         "tagline": "Designed for Living",

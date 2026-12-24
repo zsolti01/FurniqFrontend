@@ -16,7 +16,8 @@
     "categoriesPage": {
         "title": "Categories",
         "description1": "Not sure where to start?",
-        "description2": "Explore our furniture collections by room below."
+        "description2": "Explore our furniture collections by room below.",
+        "productCount": "products"
     },
     "footer": {
         "tagline": "Designed for Living",

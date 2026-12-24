@@ -13,12 +13,12 @@ export default function CategoriesList() {
   }, [])
 
   return (
-    <div className='categories-page-categories'>
+    <section className='categories-page-categories'>
       <div className="categories-page-categories-grid">
         {categories.map((category) => {
           return <CategoriesListCard key={category.id} name={category.name} imgUrl={category.imgUrl} />
         })}
       </div>
-    </div>
+    </section>
   )
 }

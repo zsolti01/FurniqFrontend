@@ -1,4 +1,5 @@
 import { Sofa, BedDouble, CookingPot, Utensils, Bath, Shirt, Monitor, Umbrella, ArrowRight, LayoutGrid } from 'lucide-react'
+import { useTranslation } from 'react-i18next';
 import './CategoriesListCard.css'
 
 const categoryIcons = {
@@ -16,6 +17,8 @@ export default function CategoriesListCard(props) {
 
     const IconComponent = categoryIcons[props.name] || LayoutGrid;
 
+    const { t } = useTranslation();
+
   return (
     <div className="categories-list-card" onClick={props.onClick}>
         <img src={props.imgUrl} alt={props.name} className='categories-list-card-bg' />
@@ -29,7 +32,7 @@ export default function CategoriesListCard(props) {
 
             <div className="categories-list-card-text">
                 <h3>{props.name}</h3>
-                <span>products</span>
+                <span>{t('categoriesPage.productCount')}</span>
             </div>
 
             <div className="categories-list-card-arrow">
