@@ -18,7 +18,7 @@ export default function Header() {
           <span className="breadcrumb-current">{t('categoriesPage.title')}</span>
         </nav>
 
-        <div className="categories-header">
+        <div className="categories-header-text">
           <h1>{t('categoriesPage.title')}</h1>
           <p>{t('categoriesPage.description1')}</p>
           <p>{t('categoriesPage.description2')}</p>
