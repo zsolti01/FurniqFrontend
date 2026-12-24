@@ -16,9 +16,7 @@
     "categoriesPage": {
         "title": "Categories",
         "description1": "Not sure where to start?",
-        "description2": "Explore our furniture collections by room below.",
-        "404errorMessage1": "Looks like our categories are taking a quick breather.",
-        "404errorMessage2": "Try refreshing in a moment or check back shortly!"
+        "description2": "Explore our furniture collections by room below."
     },
     "footer": {
         "tagline": "Designed for Living",

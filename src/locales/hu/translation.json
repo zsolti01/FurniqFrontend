@@ -16,9 +16,7 @@
     "categoriesPage": {
         "title": "Kategóriák",
         "description1": "Nem tudod, hol kezdd?",
-        "description2": "Fedezd fel bútorainkat, és találd meg a tökéletes darabokat otthonod minden helyiségébe!",
-        "404errorMessage1": "Úgy tűnik, most épp szünetel a kínálat betöltése.",
-        "404errorMessage2": "Frissíts rá egy pillanat múlva, vagy nézz vissza kicsit később, addig is jó böngészést!"
+        "description2": "Fedezd fel bútorainkat, és találd meg a tökéletes darabokat otthonod minden helyiségébe!"
     },
     "footer": {
         "tagline": "Designed for Living",

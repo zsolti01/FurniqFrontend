@@ -6,6 +6,6 @@ export default defineConfig({
   plugins: [react()],
   server: {
     host: true,
-    allowedHosts: ['://furniqproject.com', 'furniqproject.com', 'combinations-hrs-expanded-bean.trycloudflare.com', 'ctrl-pipe-priest-requirement.trycloudflare.com']
+    allowedHosts: ['://furniqproject.com', 'furniqproject.com', 'personnel-jun-ciao-mix.trycloudflare.com']
   }
 })
