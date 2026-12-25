@@ -18,9 +18,9 @@
         "description1": "Nem tudod, hol kezdd?",
         "description2": "Fedezd fel bútorainkat helyiségek szerint.",
         "productCount": "termék",
-        "footerTextH2": "Didn't find what you're looking for?",
-        "footerTextP": "Browse all our products and explore our full collection!",
-        "footerTextLink": "View all products"
+        "footerTextH2": "Nem találtad, amit keresel?",
+        "footerTextP": "Böngéssz az összes termék között és fedezd fel teljes kínálatunkat!",
+        "footerTextLink": "Összes termék megtekintése"
     },
     "footer": {
         "tagline": "Designed for Living",
