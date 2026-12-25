@@ -7,9 +7,15 @@
     max-width: 1320px;
     margin: 0 auto;
     padding: 0 32px;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 24px;
+}
+
+.categories-page-categories-grid > * {
+    flex: 0 1 calc((100% - 48px) / 3);
+    max-width: calc((100% - 48px) / 3);
 }
 
 /* XL */
@@ -21,6 +27,11 @@
     .categories-page-categories-grid{
         max-width: 1520px;
         gap: 30px;
+    }
+
+    .categories-page-categories-grid > * {
+        flex: 0 1 calc((100% - 60px) / 3);
+        max-width: calc((100% - 60px) / 3);
     }
 }
 
@@ -35,6 +46,11 @@
         padding: 0 28px;
         gap: 20px;
     }
+
+    .categories-page-categories-grid > * {
+        flex: 0 1 calc((100% - 40px) / 3);
+        max-width: calc((100% - 40px) / 3);
+    }
 }
 
 /* M */
@@ -44,8 +60,12 @@
     }
 
     .categories-page-categories-grid{
-        grid-template-columns: repeat(2, 1fr);
         gap: 18px;
+    }
+
+    .categories-page-categories-grid > * {
+        flex: 0 1 calc((100% - 18px) / 2);
+        max-width: calc((100% - 18px) / 2);
     }
 }
 
@@ -59,6 +79,11 @@
         padding: 0 20px;
         gap: 16px;
     }
+
+    .categories-page-categories-grid > * {
+        flex: 0 1 calc((100% - 16px) / 2);
+        max-width: calc((100% - 16px) / 2);
+    }
 }
 
 /* XS */
@@ -68,8 +93,12 @@
     }
 
     .categories-page-categories-grid{
-        grid-template-columns: 1fr;
         padding: 0 16px;
         gap: 14px;
+    }
+
+    .categories-page-categories-grid > * {
+        flex: 0 1 100%;
+        max-width: 100%;
     }
 }
