@@ -5,16 +5,10 @@ import CategoriesListFooterBanner from '../../components/CategoriesPageComponent
 
 export default function CategoriesPage() {
   return (
-    <div className="categories-page">
-        <div className='header'>
-            <Header />
-        </div>
-
-        <div className="categories-list">
-            <CategoriesList />
-        </div>
-
+    <main className="categories-page">
+        <Header />
+        <CategoriesList />
         <CategoriesListFooterBanner />
-    </div>
+    </main>
   )
 }
