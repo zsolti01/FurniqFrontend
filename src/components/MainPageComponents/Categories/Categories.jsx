@@ -11,7 +11,7 @@ export default function Categories({sectionRef}) {
   const { t } = useTranslation();
 
   useEffect(() => {
-    fetch('https://localhost:7080/api/Category/featured')
+    fetch('/api/Category/featured')
     .then(resp => resp.json())
     .then(data => setCategories(data))
   }, [])

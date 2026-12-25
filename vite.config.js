@@ -6,6 +6,13 @@ export default defineConfig({
   plugins: [react()],
   server: {
     host: true,
-    allowedHosts: ['://furniqproject.com', 'furniqproject.com', 'personnel-jun-ciao-mix.trycloudflare.com']
+    allowedHosts: ['://furniqproject.com', 'furniqproject.com', '.trycloudflare.com'],
+    proxy: {
+      '/api': {
+        target: 'https://localhost:7080',
+        changeOrigin: true,
+        secure: false,
+      }
+    }
   }
 })

@@ -1,6 +1,7 @@
 import './CategoriesPage.css'
 import Header from "../../components/CategoriesPageComponents/Header/Header"
 import CategoriesList from "../../components/CategoriesPageComponents/CategoriesList/CategoriesList"
+import CategoriesListFooterBanner from '../../components/CategoriesPageComponents/CategoriesListFooterBanner/CategoriesListFooterBanner'
 
 export default function CategoriesPage() {
   return (
@@ -12,6 +13,8 @@ export default function CategoriesPage() {
         <div className="categories-list">
             <CategoriesList />
         </div>
+
+        <CategoriesListFooterBanner />
     </div>
   )
 }

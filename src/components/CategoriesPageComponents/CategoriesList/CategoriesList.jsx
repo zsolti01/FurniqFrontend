@@ -7,7 +7,7 @@ export default function CategoriesList() {
   const [categories, setCategories] = useState([])
 
   useEffect(() => {
-    fetch('https://localhost:7080/api/Category')
+    fetch('/api/Category')
     .then(resp => resp.json())
     .then(data => setCategories(data))
   }, [])

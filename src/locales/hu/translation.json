@@ -17,7 +17,10 @@
         "title": "Kategóriák",
         "description1": "Nem tudod, hol kezdd?",
         "description2": "Fedezd fel bútorainkat helyiségek szerint.",
-        "productCount": "termék"
+        "productCount": "termék",
+        "footerTextH2": "Didn't find what you're looking for?",
+        "footerTextP": "Browse all our products and explore our full collection!",
+        "footerTextLink": "View all products"
     },
     "footer": {
         "tagline": "Designed for Living",
