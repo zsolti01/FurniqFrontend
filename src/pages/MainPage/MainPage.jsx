@@ -2,6 +2,7 @@ import { useRef } from "react";
 import Hero from "../../components/MainPageComponents/Hero/Hero";
 import Categories from "../../components/MainPageComponents/Categories/Categories";
 import Products from "../../components/MainPageComponents/Products/Products";
+import PromoBanner from "../../components/MainPageComponents/PromoBanner/PromoBanner";
 import './MainPage.css'
 
 export default function MainPage() {
@@ -19,6 +20,8 @@ export default function MainPage() {
         <Categories sectionRef={shopNowBtnRef}/>
 
         <Products />
+
+        <PromoBanner />
     </>
   )
 }

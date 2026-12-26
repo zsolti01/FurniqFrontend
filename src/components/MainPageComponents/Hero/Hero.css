@@ -107,7 +107,7 @@
 
 .mainpage-hero-btn:hover{
     background-color: #5b4537;
-    transform: translateY(-10px);
+    transform: translateY(-6px);
     box-shadow: 0 8px 20px rgba(83, 59, 41, 0.22);
 }
 

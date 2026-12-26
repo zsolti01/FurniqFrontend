@@ -41,3 +41,14 @@ body{
     min-width: 0;
     padding-top: var(--navbar-height, 65px);
 }
+
+button,
+a,
+input,
+select,
+textarea,
+Link,
+.footer-social-box,
+[role="button"]{
+    -webkit-tap-highlight-color: transparent;
+}
