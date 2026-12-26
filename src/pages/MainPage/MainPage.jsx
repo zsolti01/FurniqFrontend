@@ -13,14 +13,12 @@ export default function MainPage() {
   }
 
   return (
-    <div className="main-page">
-        <div className="hero">
-          <Hero onClick={scrollToCategories}/>
-        </div>
+    <>
+        <Hero onClick={scrollToCategories}/>
 
         <Categories sectionRef={shopNowBtnRef}/>
 
         <Products />
-    </div>
+    </>
   )
 }
