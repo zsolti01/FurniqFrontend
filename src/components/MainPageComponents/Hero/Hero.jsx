@@ -1,11 +1,12 @@
 import { useState, useEffect} from "react";
 import { useTranslation } from "react-i18next";
+import { ArrowRight } from "lucide-react";
 import './Hero.css'
 
 const images = [
-    "https://roomellow.com/blog/christmas-living-room-decor-ideas.png",
-    "https://www.cuindependent.com/wp-content/uploads/2025/12/christmas-decoration-1.png",
-    "https://fabfinds.co.uk/cdn/shop/articles/cosy_christmas_with_fabfinds_hero_image_2.png?v=1792664759&width=1672",
+    '/images/hero/hero-1.jpg',
+    '/images/hero/hero-2.jpg',
+    '/images/hero/hero-3.jpg',
 ];
 
 export default function Hero({onClick}) {
@@ -23,21 +24,32 @@ export default function Hero({onClick}) {
     }, []);
     
   return (
-    <section className='hero'>
-        <div className='hero-content'>
+    <section className="mainpage-hero">
+        <div className="mainpage-hero-bg-slider" aria-hidden="true">
+            {images.map((src, index) => (
+                    <img key={src} src={src} alt={`Cozy room ${index + 1}`} className={`mainpage-hero-bg-image ${index === currentIndex ? "active" : ""}`} />
+            ))}
+        </div>
 
-            <div className='hero-left'>
+        <div className="mainpage-hero-fade-overlay" aria-hidden="true"></div>
+
+        <div className="mainpage-hero-container">
+            <div className="mainpage-hero-text-box">
+                <span className="mainpage-hero-eyebrow">{t('mainPage.eyebrow')}</span>
                 <h1>{t('mainPage.title')}</h1>
                 <p>{t('mainPage.description')}</p>
-                <button onClick={onClick} className='hero-button'>{t('mainPage.shopNow')} <span>&#8594;</span></button>
+
+                <button className="mainpage-hero-btn" onClick={onClick}>
+                  <span>{t('mainPage.shopNow')}</span>
+                  <ArrowRight size={18} strokeWidth={2}/>
+                </button>
             </div>
 
-            <div className="hero-right">
-                {images.map((src, index) => (
-                    <img key={src} src={src} alt={`Christmas Living Room ${index + 1}`} className={`hero-image ${index === currentIndex ? "active" : ""}`} />
-                ))}
+            <div className="mainpage-hero-dots" role="tablist" aria-label="Hero slides">
+              {images.map((_, index) => (
+                <button key={index} type="button" aria-label={`Slide ${index + 1}`} className={`mainpage-hero-dot ${index === currentIndex ? 'active' : ''}`} onClick={() => setCurrentIndex(index)} />
+              ))}
             </div>
-
         </div>
     </section>
   )
