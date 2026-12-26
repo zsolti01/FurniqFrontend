@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useRef, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { Armchair, Search, User, Heart, ShoppingCart, Menu, X } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
@@ -8,12 +8,36 @@ export default function Navbar() {
 
   const [searchQuery, setSearchQuery] = useState('');
   const [menuOpen, setMenuOpen] = useState(false);
+  const headerRef = useRef(null);
   const closeMenu = () => setMenuOpen(false);
+
   const { t, i18n } = useTranslation();
   const currentLang = i18n.resolvedLanguage || 'en';
   const changeLanguage = (lng) => {
     i18n.changeLanguage(lng);
-  }
+  };
+
+  useEffect(() => {
+    const updateNavbarHeight = () => {
+      if (headerRef.current) {
+        const height = headerRef.current.offsetHeight;
+        document.documentElement.style.setProperty('--navbar-height', `${height}px`);
+      }
+    };
+
+    updateNavbarHeight();
+
+    const observer = new ResizeObserver(updateNavbarHeight);
+    if (headerRef.current) {
+      observer.observe(headerRef.current);
+    }
+
+    window.addEventListener('resize', updateNavbarHeight);
+    return () => {
+      observer.disconnect();
+      window.removeEventListener('resize', updateNavbarHeight);
+    };
+  }, []);
 
   return (
     <header className='navbar-header'>
