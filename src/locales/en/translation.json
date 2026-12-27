@@ -12,7 +12,10 @@
         "ourTopCategories": "Our top Categories",
         "allCategories": "All Categories",
         "featuredProducts": "Featured Products",
-        "allProducts": "All Products"
+        "allProducts": "All Products",
+        "promoBannerTitle": "Winter Sale",
+        "promoBannerSubtitle": "Up to 20% off selected items!",
+        "promoBannerButton": "Browse Offers"
     },
     "categoriesPage": {
         "title": "Categories",

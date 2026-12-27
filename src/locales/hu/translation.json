@@ -12,7 +12,10 @@
         "ourTopCategories": "Népszerű kategóriáink",
         "allCategories": "Összes kategória",
         "featuredProducts": "Kiemelt termékeink",
-        "allProducts": "Összes termék"
+        "allProducts": "Összes termék",
+        "promoBannerTitle": "Téli akciók",
+        "promoBannerSubtitle": "Csapj le a kedvenceidre akár 20%-kal olcsóbban!",
+        "promoBannerButton": "Akciós termékek"
     },
     "categoriesPage": {
         "title": "Kategóriák",
