@@ -1,0 +1,134 @@
+.promo-section{
+    width: 100%;
+    padding: 24px 0 48px 0;
+}
+
+.promo-container{
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 32px;
+}
+
+.promo-card{
+    position: relative;
+    width: 100%;
+    min-height: 250px;
+    border-radius: 22px;
+    background-color: #dfd3c6;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 48px;
+    box-shadow: 0 6px 24px rgba(59, 42, 33, 0.06);
+}
+
+.promo-bg-image{
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 65%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: 0;
+}
+
+.promo-fade-overlay{
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+        90deg,
+        #dfd3c6 0%,
+        #dfd3c6 34%,
+        rgba(223, 211, 198, 0.92) 46%,
+        rgba(223, 211, 198, 0.35) 64%,
+        rgba(223, 211, 198, 0.05) 100%
+    );
+    pointer-events: none;
+}
+
+.promo-content{
+    position: relative;
+    z-index: 2;
+    max-width: 440px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.promo-content h2{
+    color: #2c1e16;
+    font-size: 2.35rem;
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    margin: 0 0 10px 0;
+}
+
+.promo-content p{
+    color: #4f3d32;
+    font-size: 1.05rem;
+    line-height: 1.5;
+    margin: 0 0 22px 0;
+}
+
+.promo-btn{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: #7d5b42;
+    color: white;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 13px 26px;
+    border-radius: 999px;
+    transition: background-color 0.25s ease, transform 0.3s ease, box-shadow 0.25s ease;
+}
+
+.promo-btn:hover{
+    background-color: #5b4537;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(83, 59, 41, 0.24);
+}
+
+.promo-btn svg{
+    transition: transform 0.3s ease;
+}
+
+.promo-btn:hover svg{
+    transform: translateX(5px);
+}
+
+.promo-badge{
+    position: relative;
+    z-index: 2;
+    width: 118px;
+    height: 118px;
+    min-width: 118px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(-8deg);
+    filter: drop-shadow(0 6px 14px rgba(44, 30, 22, 0.25));
+}
+
+.promo-badge-shape{
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    fill: #a57c58;
+}
+
+.promo-badge-text{
+    position: relative;
+    z-index: 1;
+    color: white;
+    font-size: 1.65rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}

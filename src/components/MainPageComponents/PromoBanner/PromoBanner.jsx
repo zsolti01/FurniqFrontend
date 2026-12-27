@@ -11,7 +11,7 @@ export default function PromoBanner() {
     <section className="promo-section">
         <div className="promo-container">
             <div className="promo-card">
-                <img src="..." className="promo-bg-image" aria-hidden="true" />
+                <img src="/images/promo-banner.jpg" className="promo-bg-image" aria-hidden="true" />
 
                 <div className="promo-fade-overlay" aria-hidden="true"></div>
 
