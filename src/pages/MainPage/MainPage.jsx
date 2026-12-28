@@ -4,6 +4,7 @@ import Categories from "../../components/MainPageComponents/Categories/Categorie
 import Products from "../../components/MainPageComponents/Products/Products";
 import PromoBanner from "../../components/MainPageComponents/PromoBanner/PromoBanner";
 import './MainPage.css'
+import TrustBar from "../../components/MainPageComponents/TrustBar/TrustBar";
 
 export default function MainPage() {
 
@@ -22,6 +23,8 @@ export default function MainPage() {
         <Products />
 
         <PromoBanner />
+
+        <TrustBar />
     </>
   )
 }

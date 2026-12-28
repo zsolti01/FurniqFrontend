@@ -15,7 +15,15 @@
         "allProducts": "All Products",
         "promoBannerTitle": "Winter Sale",
         "promoBannerSubtitle": "Up to 20% off selected items!",
-        "promoBannerButton": "Browse Offers"
+        "promoBannerButton": "Browse Offers",
+        "trustbarShippingTitle": "Gyors szállítás",
+        "trustbarShippingDesc": "3-5 munkanapon belül",
+        "trustbarReturnTitle": "14 napos visszaküldés",
+        "trustbarReturnDesc": "Kockázatmentes vásárlás",
+        "trustbarPaymentTitle": "Biztonságos fizetés",
+        "trustbarPaymentDesc": "100%-ban védett tranzakció",
+        "trustbarSupportTitle": "Ügyfélszolgálat",
+        "trustbarSupportDesc": "Segítőkész csapat minden nap"
     },
     "categoriesPage": {
         "title": "Categories",

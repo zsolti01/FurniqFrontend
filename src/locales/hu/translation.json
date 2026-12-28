@@ -15,7 +15,15 @@
         "allProducts": "Összes termék",
         "promoBannerTitle": "Téli akciók",
         "promoBannerSubtitle": "Csapj le a kedvenceidre akár 20%-kal olcsóbban!",
-        "promoBannerButton": "Akciós termékek"
+        "promoBannerButton": "Akciós termékek",
+        "trustbarShippingTitle": "Gyors szállítás",
+        "trustbarShippingDesc": "3-5 munkanapon belül",
+        "trustbarReturnTitle": "14 napos visszaküldés",
+        "trustbarReturnDesc": "Kockázatmentes vásárlás",
+        "trustbarPaymentTitle": "Biztonságos fizetés",
+        "trustbarPaymentDesc": "100%-ban védett tranzakció",
+        "trustbarSupportTitle": "Ügyfélszolgálat",
+        "trustbarSupportDesc": "Segítőkész csapat minden nap"
     },
     "categoriesPage": {
         "title": "Kategóriák",
