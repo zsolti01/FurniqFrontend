@@ -1,0 +1,133 @@
+.trust-section{
+    width: 100%;
+    padding: 28px 0;
+}
+
+.trust-container{
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 32px;
+}
+
+.trust-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-items: center;
+    gap: 24px;
+}
+
+.trust-item{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.trust-icon-box{
+    width: 46px;
+    height: 46px;
+    min-width: 46px;
+    border-radius: 12px;
+    background-color: #ead9ca;
+    color: #6b4e38;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.trust-text h3{
+    color: #3B2A21;
+    font-size: 0.98rem;
+    font-weight: 700;
+    margin: 0 0 2px 0;
+    line-height: 1.3;
+}
+
+.trust-text p{
+    color: #5b4537;
+    font-size: 0.85rem;
+    margin: 0;
+    line-height: 1.35;
+}
+
+/* XL */
+@media (min-width: 1701px) {
+    .trust-section{
+        padding: 34px 0;
+    }
+
+    .trust-container{
+        max-width: 1560px;
+    }
+
+    .trust-icon-box{
+        width: 52px;
+        height: 52px;
+        min-width: 52px;
+    }
+
+    .trust-text h3{
+        font-size: 1.08rem;
+    }
+
+    .trust-text p{
+        font-size: 0.92rem;
+    }
+}
+
+/* L */
+@media (max-width: 1200px) {
+    .trust-container{
+        max-width: 100%;
+        padding: 0 28px;
+    }
+
+    .trust-grid{
+        gap: 18px;
+    }
+}
+
+/* M */
+@media (max-width: 992px) {
+    .trust-grid{
+        grid-template-columns: repeat(2, 1fr);
+        justify-items: start;
+        gap: 22px 24px;
+    }
+}
+
+/* S */
+@media (max-width: 768px) {
+    .trust-section{
+        padding: 24px 0;
+    }
+
+    .trust-container{
+        padding: 0 20px;
+    }
+
+    .trust-text h3{
+        font-size: 0.95rem;
+    }
+
+    .trust-text p{
+        font-size: 0.82rem;
+    }
+}
+
+/* XS */
+@media (max-width: 576px) {
+    .trust-container{
+        padding: 0 16px;
+    }
+    
+    .trust-grid{
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .trust-icon-box{
+        width: 42px;
+        height: 42px;
+        min-width: 42px;
+    }
+}

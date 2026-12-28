@@ -14,17 +14,17 @@ export default function TrustBar() {
         },
         {
             icon: RotateCcw,
-            title: t('mainPage.trustbarShippingTitle'),
+            title: t('mainPage.trustbarReturnTitle'),
             desc: t('mainPage.trustbarReturnDesc'),
         },
         {
             icon: ShieldCheck,
-            title: t('mainPage.trustbarShippingTitle'),
+            title: t('mainPage.trustbarPaymentTitle'),
             desc: t('mainPage.trustbarPaymentDesc'),
         },
         {
             icon: Headphones,
-            title: t('mainPage.trustbarShippingTitle'),
+            title: t('mainPage.trustbarSupportTitle'),
             desc: t('mainPage.trustbarSupportDesc'),
         },
     ];
