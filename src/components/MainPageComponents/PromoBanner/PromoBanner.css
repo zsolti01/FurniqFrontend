@@ -131,6 +131,7 @@
     font-size: 1.65rem;
     font-weight: 800;
     letter-spacing: -0.02em;
+    padding-bottom: 10px;
 }
 
 /* XL */
@@ -193,6 +194,10 @@
     .promo-content h2{
         font-size: 2.1rem;
     }
+
+    .promo-badge-text{
+        padding-bottom: 10px
+    }
 }
 
 /* M */
@@ -236,6 +241,7 @@
 
     .promo-badge-text{
         font-size: 1.4rem;
+        padding-bottom: 10px
     }
 }
 
@@ -290,6 +296,7 @@
 
     .promo-badge-text{
         font-size: 1.2rem;
+        padding-bottom: 8px
     }
 }
 
@@ -338,5 +345,6 @@
 
     .promo-badge-text{
         font-size: 1.05rem;
+        padding-bottom: 5px;
     }
 }
