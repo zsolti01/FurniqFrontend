@@ -132,3 +132,211 @@
     font-weight: 800;
     letter-spacing: -0.02em;
 }
+
+/* XL */
+@media (min-width: 1701px) {
+    .promo-section{
+        padding: 32px 0 64px 0;
+    }
+
+    .promo-container{
+        max-width: 1520px;
+    }
+
+    .promo-card{
+        min-height: 290px;
+        padding: 48px 60px;
+        border-radius: 26px;
+    }
+
+    .promo-content{
+        max-width: 520px;
+    }
+
+    .promo-content h2{
+        font-size: 2.75rem;
+    }
+
+    .promo-content p{
+        font-size: 1.15rem;
+        margin-bottom: 26px;
+    }
+
+    .promo-btn{
+        font-size: 1.02rem;
+        padding: 15px 30px;
+    }
+
+    .promo-badge{
+        width: 136px;
+        height: 136px;
+        min-width: 136px;
+    }
+
+    .promo-badge-text{
+        font-size: 1.9rem;
+    }
+}
+
+/* L */
+@media (max-width: 1200px) {
+    .promo-container{
+        max-width: 100%;
+        padding: 0 28px;
+    }
+
+    .promo-card{
+        padding: 36px 40px;
+        min-height: 230px;
+    }
+
+    .promo-content h2{
+        font-size: 2.1rem;
+    }
+}
+
+/* M */
+@media (max-width: 992px) {
+    .promo-section{
+        padding: 20px 0 40px 0;
+    }
+
+    .promo-card{
+        padding: 32px 32px;
+        min-height: 215px;
+    }
+
+    .promo-bg-image{
+        width: 75%;
+    }
+
+    .promo-fade-overlay{
+        background: linear-gradient(
+            90deg,
+            #dfd3c6 0%,
+            #dfd3c6 42%,
+            rgba(223, 211, 198, 0.85) 62%,
+            rgba(223, 211, 198, 0.25) 100%
+        );
+    }
+
+    .promo-content h2{
+        font-size: 1.9rem;
+    }
+
+    .promo-content p{
+        font-size: 0.98rem;
+    }
+
+    .promo-badge{
+        width: 100px;
+        height: 100px;
+        min-width: 100px;
+    }
+
+    .promo-badge-text{
+        font-size: 1.4rem;
+    }
+}
+
+/* S */
+@media (max-width: 768px) {
+    .promo-container{
+        padding: 0 20px;
+    }
+
+    .promo-card{
+        padding: 28px 24px;
+        border-radius: 18px;
+        align-items: flex-end;
+    }
+
+    .promo-bg-image{
+        width: 100%;
+    }
+
+    .promo-fade-overlay{
+        background: linear-gradient(
+            90deg,
+            rgba(223, 211, 198, 0.96) 0%,
+            rgba(223, 211, 198, 0.88) 58%,
+            rgba(223, 211, 198, 0.45) 100%
+        );
+    }
+
+    .promo-content{
+        max-width: 70%;
+    }
+
+    .promo-content h2{
+        font-size: 1.7rem;
+    }
+
+    .promo-content p{
+        font-size: 0.92rem;
+        margin-bottom: 18px;
+    }
+
+    .promo-btn{
+        padding: 11px 22px;
+        font-size: 0.9rem;
+    }
+
+    .promo-badge{
+        width: 84px;
+        height: 84px;
+        min-width: 84px;
+    }
+
+    .promo-badge-text{
+        font-size: 1.2rem;
+    }
+}
+
+/* XS */
+@media (max-width: 576px) {
+    .promo-section{
+        padding: 16px 0 32px 0;
+    }
+
+    .promo-container{
+        padding: 0 16px;
+    }
+
+    .promo-card{
+        padding: 24px 20px;
+        min-height: 200px;
+    }
+
+    .promo-content{
+        max-width: 100%;
+    }
+
+    .promo-content h2{
+        font-size: 1.5rem;
+        padding-right: 76px;
+    }
+
+    .promo-content p{
+        font-size: 0.88rem;
+        margin-bottom: 16px;
+    }
+
+    .promo-btn{
+        padding: 10px 20px;
+        font-size: 0.88rem;
+    }
+
+    .promo-badge{
+        position: absolute;
+        top: 16px;
+        right: 16px;
+        width: 72px;
+        height: 72px;
+        min-width: 72px;
+    }
+
+    .promo-badge-text{
+        font-size: 1.05rem;
+    }
+}
