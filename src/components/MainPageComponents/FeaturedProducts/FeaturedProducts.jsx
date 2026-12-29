@@ -21,7 +21,7 @@ export default function Products() {
         </div>
 
         <div className="featured-products-grid">
-          {products.slice(0, 4).map((product) => (
+          {products.slice(7, 11).map((product) => (
             <FeaturedProductCard key={product.id} product={product} />
           ))}
         </div>
