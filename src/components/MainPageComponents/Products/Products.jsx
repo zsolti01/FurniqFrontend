@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import './Products.css'
 import products from '../../../data/products.js'
-import ProductCard from '../../MainPageComponents/ProductCard/ProductCard.jsx'
+import FeaturedProductCard from '../../MainPageComponents/FeaturedProductCard/FeaturedProductCard.jsx'
 
 export default function Products() {
 
@@ -19,7 +19,7 @@ export default function Products() {
       <div className="products-grid">
 
         {products.slice(0, 12).map((product) => (
-          <ProductCard key={product.id} product={product} />
+          <FeaturedProductCard key={product.id} product={product} />
         ))}
 
       </div>
