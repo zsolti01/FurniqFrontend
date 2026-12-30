@@ -157,6 +157,7 @@
 
     .featured-products-header{
         margin-bottom: 18px;
+        flex-direction: column;
     }
 
     .featured-products-header h2{

@@ -157,6 +157,7 @@
 
     .featured-categories-header{
         margin-bottom: 18px;
+        flex-direction: column;
     }
 
     .featured-categories-header h2{
