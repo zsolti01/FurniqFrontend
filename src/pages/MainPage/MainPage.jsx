@@ -1,7 +1,7 @@
 import { useRef } from "react";
 import Hero from "../../components/MainPageComponents/Hero/Hero";
-import Categories from "../../components/MainPageComponents/Categories/Categories";
-import Products from "../../components/MainPageComponents/FeaturedProducts/FeaturedProducts";
+import FeaturedCategories from "../../components/MainPageComponents/FeaturedCategories/FeaturedCategories";
+import FeaturedProducts from "../../components/MainPageComponents/FeaturedProducts/FeaturedProducts";
 import PromoBanner from "../../components/MainPageComponents/PromoBanner/PromoBanner";
 import TrustBar from "../../components/MainPageComponents/TrustBar/TrustBar";
 import './MainPage.css'
@@ -18,9 +18,9 @@ export default function MainPage() {
     <>
         <Hero onClick={scrollToCategories}/>
 
-        <Categories sectionRef={shopNowBtnRef}/>
+        <FeaturedCategories sectionRef={shopNowBtnRef}/>
 
-        <Products />
+        <FeaturedProducts />
 
         <PromoBanner />
 
