@@ -59,6 +59,7 @@
     },
     "productsPage": {
         "title": "Our Products",
-        "404errorMessage": "Under construction"
+        "breadcrumb": "Products",
+        "desc": "Browse our complete furniture collection and find the perfect pieces for your home."
     }
 }

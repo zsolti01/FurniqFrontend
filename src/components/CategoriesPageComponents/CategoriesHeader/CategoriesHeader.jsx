@@ -10,12 +10,12 @@ export default function Header() {
   return (
     <header className="categories-header-wrapper">
       <div className="categories-header-container">
-        <nav className="breadcrumb" aria-label='Breadcrumb'>
-          <Link to="/" className='breadcrumb-home' aria-label='Home'>
+        <nav className="categories-breadcrumb" aria-label='Breadcrumb'>
+          <Link to="/" className='categories-breadcrumb-home' aria-label='Home'>
             <Home size={16} strokeWidth={2} />
           </Link>
-          <span className="breadcrumb-separator">/</span>
-          <span className="breadcrumb-current">{t('categoriesPage.title')}</span>
+          <span className="categories-breadcrumb-separator">/</span>
+          <span className="categories-breadcrumb-current">{t('categoriesPage.title')}</span>
         </nav>
 
         <div className="categories-header-text">

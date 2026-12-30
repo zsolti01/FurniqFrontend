@@ -1,0 +1,95 @@
+.products-header-banner{
+    position: relative;
+    width: 100%;
+    min-height: 250px;
+    overflow: hidden;
+    border-bottom: 1px solid rgba(91, 69, 55, 0.08);
+    display: flex;
+    align-items: center;
+}
+
+.products-header-bg{
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 58%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: 0;
+}
+
+.products-header-overlay{
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+        90deg,
+        #ece2d7 0%,
+        #ece2d7 38%,
+        rgba(236, 226, 215, 0.92) 52%,
+        rgba(236, 226, 215, 0.4) 70%,
+        rgba(236, 226, 215, 0.05) 100%
+    );
+    pointer-events: none;
+}
+
+.products-header-container{
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 28px 32px 44px 32px;
+}
+
+.products-breadcrumb{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.875rem;
+    color: #6e5d52;
+    margin-bottom: 24px;
+}
+
+.products-breadcrumb-home{
+    display: inline-flex;
+    align-items: center;
+    color: #7A5C4B;
+    text-decoration: none;
+    transition: color 0.2s ease, transform 0.3s ease;
+}
+
+.products-breadcrumb-home:hover{
+    color: #5b4537;
+}
+
+.products-breadcrumb-separator{
+    color: #a8988d;
+    user-select: none;
+}
+
+.products-breadcrumb-current{
+    color: #5b4537;
+    font-weight: 500;
+}
+
+.products-header-text{
+    max-width: 540px;
+}
+
+.products-header-text h1{
+    color: #5b4537;
+    font-size: 2.75rem;
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    margin: 0 0 12px 0;
+}
+
+.products-header-text p{
+    color: #6e5d52;
+    font-size: 1.02rem;
+    line-height: 1.55;
+    margin: 0;
+}

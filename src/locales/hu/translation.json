@@ -59,6 +59,7 @@
     },
     "productsPage": {
         "title": "Termékeink",
-        "404errorMessage": "Ez az oldal még készül. Hamarosan elérhető lesz!"
+        "breadcrumb": "Termékek",
+        "desc": "Böngéssz teljes bútorkínálatunkban, és találd meg a tökéletes darabokat otthonodba!"
     }
 }

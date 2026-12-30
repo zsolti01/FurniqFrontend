@@ -18,8 +18,8 @@ export default function Categories({sectionRef}) {
   }, [])
 
   return (
-    <section className="featured-categories-component">
-      <div className="featured-categories-container" ref={sectionRef}>
+    <section className="featured-categories-component" ref={sectionRef}>
+      <div className="featured-categories-container">
         <div className="featured-categories-header">
           <h2>{t('mainPage.ourTopCategories')}</h2>
           <Link to="/categories" className='all-categories-link'>
