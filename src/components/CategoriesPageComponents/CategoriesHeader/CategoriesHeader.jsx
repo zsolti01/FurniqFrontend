@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Home } from 'lucide-react'
-import './Header.css'
+import './CategoriesHeader.css'
 
 export default function Header() {
 
